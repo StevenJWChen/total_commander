@@ -1,0 +1,9 @@
+# No external dependencies required
+# This application uses only Python standard library modules:
+# - tkinter (GUI framework)
+# - os, shutil (file operations)
+# - pathlib (path handling)
+# - subprocess (opening files)
+# - datetime (file timestamps)
+# - threading (search functionality)
+# - fnmatch (pattern matching)
